@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-09-1796858653554",
-  "updatedAt": "2026-12-09T23:24:13.554Z",
-  "latestTradeDate": "2026-12-09",
+  "version": "2026-12-11-1796952545413",
+  "updatedAt": "2026-12-11T01:29:05.413Z",
+  "latestTradeDate": "2026-12-11",
   "totalStocks": 32,
   "failedCount": 0,
   "stocks": [
@@ -9,257 +9,257 @@
       "symbol": "sh000001",
       "name": "上证指数",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh000300",
       "name": "沪深300",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh600150",
       "name": "中国船舶",
       "source": "eastmoney",
-      "count": 1899,
+      "count": 1901,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh600158",
       "name": "中体产业",
       "source": "eastmoney",
-      "count": 1923,
+      "count": 1925,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh600188",
       "name": "兖矿能源",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh600593",
       "name": "大连圣亚",
       "source": "eastmoney",
-      "count": 1913,
+      "count": 1915,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh600760",
       "name": "中航沈飞",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh600803",
       "name": "新奥股份",
       "source": "eastmoney",
-      "count": 1906,
+      "count": 1908,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh600893",
       "name": "航发动力",
       "source": "eastmoney",
-      "count": 1914,
+      "count": 1916,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh600903",
       "name": "贵州燃气",
       "source": "eastmoney",
-      "count": 1919,
+      "count": 1921,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh600977",
       "name": "中国电影",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh601088",
       "name": "中国神华",
       "source": "eastmoney",
-      "count": 1915,
+      "count": 1917,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh601225",
       "name": "陕西煤业",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh601898",
       "name": "中煤能源",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh603099",
       "name": "长白山",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh603103",
       "name": "横店影视",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh603393",
       "name": "新天然气",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh605090",
       "name": "九丰能源",
       "source": "eastmoney",
-      "count": 1335,
+      "count": 1337,
       "firstDate": "2021-05-25",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh605099",
       "name": "共创草坪",
       "source": "eastmoney",
-      "count": 1499,
+      "count": 1501,
       "firstDate": "2020-09-30",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sh605299",
       "name": "舒华体育",
       "source": "eastmoney",
-      "count": 1451,
+      "count": 1453,
       "firstDate": "2020-12-15",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sz000530",
       "name": "冰山冷热",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sz000768",
       "name": "中航西飞",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sz000983",
       "name": "山西焦煤",
       "source": "eastmoney",
-      "count": 1915,
+      "count": 1917,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sz002179",
       "name": "中航光电",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sz002639",
       "name": "雪人股份",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sz002739",
       "name": "万达电影",
       "source": "eastmoney",
-      "count": 1919,
+      "count": 1921,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sz002858",
       "name": "力盛体育",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sz002911",
       "name": "佛燃能源",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sz300005",
       "name": "探路者",
       "source": "eastmoney",
-      "count": 1922,
+      "count": 1924,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sz300133",
       "name": "华策影视",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sz300251",
       "name": "光线传媒",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     },
     {
       "symbol": "sz300651",
       "name": "金陵体育",
       "source": "eastmoney",
-      "count": 1925,
+      "count": 1927,
       "firstDate": "2019-01-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-11"
     }
   ]
 }
